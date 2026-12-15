@@ -5,9 +5,26 @@ public enum CoffeeMachineState
     Broken
 }
 
+public enum CoffeeMachineTrigger
+{
+    TurnOn,
+    TurnOff,
+    Fail,
+    Repair
+}
+
+
+// dotnet add package stateless
+
 public class CoffeeMachine
 {
-    public CoffeeMachineState State { get; private set; } = CoffeeMachineState.Off;
+    public CoffeeMachineState State { get; private set; }
+
+
+    public CoffeeMachine()
+    {
+        State = CoffeeMachineState.Off;
+    }
 
     public void TurnOn()
     {

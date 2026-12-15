@@ -1,7 +1,12 @@
-﻿var coffeeMachine = new CoffeeMachine();
+﻿var coffeeMachine = new CoffeeMachineFSM();
+
+Console.ForegroundColor = ConsoleColor.DarkGreen;
+Console.WriteLine(coffeeMachine.ToMermaidGraph());
+Console.ResetColor();
 
 Console.WriteLine(coffeeMachine.State); // Off
 
+coffeeMachine.TurnOff();
 coffeeMachine.TurnOff();
 
 coffeeMachine.TurnOn();
