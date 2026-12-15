@@ -43,8 +43,9 @@ Uwaga: `TurnOff()` w stanie Off nic nie robi (pętla bez zmiany stanu).
 
 ## Uruchomienie
 
+Z katalogu projektu (`finite-state-machine/src`):
+
 ```bash
-cd CoffeeMachineDemo
 dotnet run
 ```
 
@@ -60,5 +61,6 @@ Ready
 
 ## Struktura projektu
 
+- `CoffeeMachineDemo.csproj` – plik projektu (.NET 10).
 - `CoffeeMachine.cs` – enum `CoffeeMachineState` oraz klasa `CoffeeMachine` z logiką przejść stanów.
 - `Program.cs` – przykład użycia: włączenie, awaria, naprawa i ponowne włączenie automatu.

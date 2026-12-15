@@ -13,6 +13,5 @@ Console.WriteLine(coffeeMachine.State); // Broken
 coffeeMachine.Repair();
 Console.WriteLine(coffeeMachine.State); // Off
 
-
 coffeeMachine.TurnOn();
 Console.WriteLine(coffeeMachine.State); // Ready
