@@ -29,6 +29,21 @@ Automat do kawy może znajdować się w jednym z trzech stanów (`CoffeeMachineS
 6. Naprawa automatu (`Repair`) powoduje przejście ze stanu Broken do stanu Off.
 7. Po naprawie automat wymaga ponownego włączenia, aby był gotowy do pracy.
 
+## Diagram
+
+```mermaid
+stateDiagram-v2
+        Off --> Ready : TurnOn
+        Off --> Broken : Fail
+        Off --> Off : TurnOff
+        Ready --> Off : TurnOff
+        Ready --> Broken : Fail
+        Broken --> Off : Repair
+[*] --> Off
+```
+
+
+
 ## Diagram przejść
 
 ```
